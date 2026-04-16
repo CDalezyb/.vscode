@@ -1,0 +1,39 @@
+{
+  "configurations": [
+    {
+      "name": "Linux",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "/usr/include/python3.12",
+        "/usr/local/lib/python3.12/dist-packages/torch/include",
+        "/usr/local/lib/python3.12/dist-packages/torch/include/torch/csrc/api/include",
+        "/usr/local/cuda/include",
+        "/usr/local/cuda/targets/x86_64-linux/include"
+      ],
+      "defines": [
+        "__CUDA_ARCH__=800",
+        "TORCH_API=",
+        "TORCH_EXTENSION_NAME=",
+        "_GLIBCXX_USE_CXX11_ABI=0"
+      ],
+      "compilerPath": "/usr/bin/g++",
+      "cStandard": "c17",
+      "cppStandard": "c++17",
+      "intelliSenseMode": "linux-gcc-x64",
+      "compilerArgs": [
+        "-fPIC"
+      ],
+      "browse": {
+        "path": [
+          "${workspaceFolder}/**",
+          "/usr/include/python3.12",
+          "/usr/local/lib/python3.12/dist-packages/torch/include",
+          "/usr/local/lib/python3.12/dist-packages/torch/include/torch/csrc/api/include",
+          "/usr/local/cuda/include"
+        ],
+        "limitSymbolsToIncludedHeaders": true
+      }
+    }
+  ],
+  "version": 4
+}

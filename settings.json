@@ -1,0 +1,11 @@
+{
+  "git.autoRepositoryDetection": "subFolders",
+  "git.ignoreLimitWarning": true,
+  "cmake.sourceDirectory": "/data/yibiao.zhou/oneLLM/tests/csrc",
+  "files.associations": {
+    "*.cu": "cuda-cpp",
+    "*.cuh": "cuda-cpp"
+  },
+  "C_Cpp.default.intelliSenseMode": "linux-gcc-x64",
+  "C_Cpp.intelliSenseCachePath": "${workspaceFolder}/.vscode/.intellisense-cache"
+}
